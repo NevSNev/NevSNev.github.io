@@ -8,7 +8,7 @@ need to edit React or CSS source code for the content listed below.
 | `site.json` | Browser title, search description, document language, and copyright name |
 | `hero.json` | Profile, title, labels, résumé, and social links |
 | `about.json` | Biography and quote |
-| `news.json` | News timeline, newest first; set `"highlighted": true` on an entry to display it in red |
+| `news.json` | News timeline, newest first; set `"highlighted": true` to emphasize an entry with the theme accent and a filled timeline marker |
 | `publications.json` | Publication cards |
 | `publication-previews.json` | Optional custom paper preview content and layouts |
 | `paper-recommendations.json` | Related Papers and optional Daily Papers |

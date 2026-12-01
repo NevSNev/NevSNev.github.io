@@ -12,12 +12,12 @@ function NewsSegment({ segment }) {
 
 export default function News() {
   return (
-    <section className="News" id="news">
-      <div className="card-title">News</div>
+    <section className="News" id="news" aria-labelledby="news-heading">
+      <h2 className="card-title" id="news-heading">News</h2>
       <ul className="news-list">
         {newsItems.map(({ date, segments, highlighted }) => (
           <li key={`${date}-${segments.map(segment => segment.text).join("")}`} className={highlighted ? "news-highlighted" : undefined}>
-            <div className="news-time">{date}</div>
+            <time className="news-time" dateTime={date.replace(".", "-")}>{date}</time>
             <div className="news-content">
               {segments.map((segment, index) => <NewsSegment segment={segment} key={index} />)}
             </div>

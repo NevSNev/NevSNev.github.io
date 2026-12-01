@@ -9,16 +9,6 @@
     ]
   },
   {
-    "date": "2026.08",
-    "segments": [
-      { "text": "Our paper " },
-      { "text": "FloED", "href": "https://doi.org/10.1109/TCSVT.2026.3680155" },
-      { "text": " on optical-flow-guided video inpainting diffusion was published in " },
-      { "text": "IEEE TCSVT", "strong": true },
-      { "text": " (vol. 36, no. 8)." }
-    ]
-  },
-  {
     "date": "2026.07",
     "highlighted": true,
     "segments": [
@@ -33,6 +23,15 @@
       { "text": "Released " },
       { "text": "WorldCraft", "href": "https://arxiv.org/abs/2605.25077" },
       { "text": " — persistent object-state control in camera-navigable video world models." }
+    ]
+  },
+  {
+    "date": "2026.03",
+    "segments": [
+      { "text": "FloED", "href": "https://doi.org/10.1109/TCSVT.2026.3680155" },
+      { "text": " was accepted for publication in " },
+      { "text": "IEEE TCSVT", "strong": true },
+      { "text": "." }
     ]
   },
   {
