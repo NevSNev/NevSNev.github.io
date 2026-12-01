@@ -69,7 +69,7 @@
     },
     "news": { "type": "array", "items": {
       "type": "object", "additionalProperties": false, "required": ["date", "segments"],
-      "properties": { "date": { "$ref": "#/$defs/text" }, "segments": { "$ref": "#/$defs/segments" } }
+      "properties": { "date": { "$ref": "#/$defs/text" }, "segments": { "$ref": "#/$defs/segments" }, "highlighted": { "type": "boolean" } }
     } },
     "publications": { "type": "array", "items": {
       "type": "object", "additionalProperties": false,

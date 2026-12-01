@@ -11,5 +11,19 @@ function NewsSegment({ segment }) {
 }
 
 export default function News() {
-  return <section className="News" id="news"><div className="card-title">News</div><ul className="news-list">{newsItems.map((item) => <li key={item.date}><div className="news-time">{item.date}</div><div className="news-content">{item.segments.map((segment, index) => <NewsSegment segment={segment} key={`${item.date}-${index}`} />)}</div></li>)}</ul></section>;
+  return (
+    <section className="News" id="news">
+      <div className="card-title">News</div>
+      <ul className="news-list">
+        {newsItems.map(({ date, segments, highlighted }) => (
+          <li key={`${date}-${segments.map(segment => segment.text).join("")}`} className={highlighted ? "news-highlighted" : undefined}>
+            <div className="news-time">{date}</div>
+            <div className="news-content">
+              {segments.map((segment, index) => <NewsSegment segment={segment} key={index} />)}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
 }

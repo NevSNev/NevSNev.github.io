@@ -1,28 +1,11 @@
 [
   {
     "date": "2026.12",
+    "highlighted": true,
     "segments": [
       { "text": "Three papers were accepted to " },
       { "text": "AAAI 2027", "strong": true },
-      { "text": ". One paper was accepted to " },
-      { "text": "ACM MM 2026", "strong": true },
       { "text": "." }
-    ]
-  },
-  {
-    "date": "2026.10",
-    "segments": [
-      { "text": "Released " },
-      { "text": "WorldCycle", "href": "https://arxiv.org/abs/2608.04964" },
-      { "text": " — self-verifiable reinforcement learning for long-horizon video world models." }
-    ]
-  },
-  {
-    "date": "2026.07",
-    "segments": [
-      { "text": "Released " },
-      { "text": "WorldCraft", "href": "https://arxiv.org/abs/2605.25077" },
-      { "text": " — persistent object-state control in camera-navigable video world models." }
     ]
   },
   {
@@ -33,6 +16,23 @@
       { "text": " on optical-flow-guided video inpainting diffusion was published in " },
       { "text": "IEEE TCSVT", "strong": true },
       { "text": " (vol. 36, no. 8)." }
+    ]
+  },
+  {
+    "date": "2026.07",
+    "highlighted": true,
+    "segments": [
+      { "text": "One paper was accepted to " },
+      { "text": "ACM MM 2026", "strong": true },
+      { "text": "." }
+    ]
+  },
+  {
+    "date": "2026.07",
+    "segments": [
+      { "text": "Released " },
+      { "text": "WorldCraft", "href": "https://arxiv.org/abs/2605.25077" },
+      { "text": " — persistent object-state control in camera-navigable video world models." }
     ]
   },
   {
