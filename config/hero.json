@@ -19,6 +19,11 @@
   ],
   "primaryLinks": [
     {
+      "label": "CV",
+      "asset": "assets/Bohai-Gu-CV.pdf",
+      "preview": "pdf"
+    },
+    {
       "label": "arXiv",
       "url": "https://arxiv.org/a/gu_b_6"
     },

@@ -1,0 +1,68 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=18mm,right=18mm,top=15mm,bottom=15mm]{geometry}
+\usepackage{xcolor}
+\usepackage[unicode,hidelinks,pdfauthor={Bohai Gu},pdftitle={Bohai Gu -- Curriculum Vitae}]{hyperref}
+\definecolor{accent}{HTML}{24546B}
+\definecolor{muted}{HTML}{4D5960}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedright
+
+\newcommand{\cvsection}[1]{\par\addvspace{9pt}{\sffamily\large\bfseries\color{accent}#1}\par
+  \nobreak\vspace{2pt}{\color{accent!40}\hrule height 0.4pt}\nobreak\vspace{4pt}}
+\newcommand{\paper}[5]{\par\addvspace{5pt}\noindent
+  \begin{minipage}[t]{25mm}\raggedright\small\sffamily\bfseries\color{accent}#1\par
+  {\normalfont\small\color{muted}#2}\end{minipage}\hfill
+  \begin{minipage}[t]{\dimexpr\linewidth-28mm\relax}\raggedright
+  \href{#3}{\textbf{#4}}\par{\small #5}\end{minipage}\par}
+\newcommand{\entry}[3]{\par\addvspace{4pt}\textbf{#1}\hfill{\small\color{muted}#2}\par #3\par}
+
+\begin{document}
+{\sffamily\bfseries\fontsize{29}{31}\selectfont Bohai Gu}\hfill
+{\small\sffamily\color{muted}Curriculum Vitae\enspace/\enspace December 2026}\par
+Ph.D. student in Computer Science, The Hong Kong University of Science and Technology\par
+{\small\color{accent}\href{mailto:bhguaa@connect.ust.hk}{bhguaa@connect.ust.hk}\quad\textbar\quad
+\href{https://nevsnev.github.io/}{nevsnev.github.io}}\par
+
+\cvsection{Research Interests}
+Interactive video world models, controllable video generation, and video editing.
+
+\cvsection{Selected Publications}
+\paper{AAAI 2027}{Accepted}{https://arxiv.org/abs/2608.04964}
+  {WorldCycle: Self-Verifiable Reinforcement Learning for Long-Horizon Video World Models}
+  {\textbf{Bohai Gu}, Yueyang Yuan, Taiyi Wu, Dazhao Du, Jian Liu, Xiaoyi Pang, Jie Zhang, Xiaocheng Lu, Haobin Zhong, Xiaotong Zhao, Alan Zhao, Song Guo}
+\paper{AAAI 2027}{Accepted}{https://arxiv.org/abs/2603.06140}
+  {PhysInsert: Anticipatory Planning and Spatial Preference Optimization for Physics-Verifiable Video Object Insertion}
+  {\textbf{Bohai Gu}*, Taiyi Wu, Dazhao Du, Jian Liu, Shuai Yang, Xiaotong Zhao, Alan Zhao, Yueyang Yuan*, Xiaoyi Pang, Jie Zhang, Song Guo\enspace{\itshape (* equal contribution)}}
+\paper{arXiv 2026}{Preprint}{https://arxiv.org/abs/2605.25077}
+  {WorldCraft: Persistent Object-State Control in Camera-Navigable Video World Models}
+  {\textbf{Bohai Gu}, Taiyi Wu, Yueyang Yuan, Jian Liu, Xiaocheng Lu, Dazhao Du, Jie Zhang, Jinxiang Lai, Shuai Yang, Xiaotong Zhao, Alan Zhao, Song Guo}
+\paper{IEEE TCSVT}{2026}{https://doi.org/10.1109/TCSVT.2026.3680155}
+  {Harmonizing Text-Guided Video Inpainting With Optical Flow Diffusion}
+  {\textbf{Bohai Gu}, Song Guo}
+\paper{ICCV 2023}{}{https://arxiv.org/abs/2304.11335}
+  {Two Birds, One Stone: A Unified Framework for Joint Learning of Image and Video Style Transfers}
+  {\textbf{Bohai Gu}, Heng Fan, Libo Zhang}
+
+\cvsection{Education}
+\small
+\entry{The Hong Kong University of Science and Technology}{Sep 2024 -- present}
+  {Ph.D. in Computer Science \enspace\textbar\enspace Advisor: Prof. Song Guo}
+\entry{Institute of Software, Chinese Academy of Sciences}{2021 -- 2024}{M.Sc. in Software Engineering}
+\entry{University of Electronic Science and Technology of China}{2017 -- 2021}
+  {B.Sc. in Information and Software Engineering \enspace\textbar\enspace GPA: 3.86/4.00; ranked 6th of 123}
+
+\cvsection{Research Experience}
+\entry{Tencent Video}{Research Intern}
+  {\textbf{WorldCycle:} Used reversible action sequences to measure and reduce drift in video world models without annotated trajectories.
+  \textbf{PhysInsert:} Planned where an inserted object should move and trained the generator on localized comparisons of physical plausibility.
+  \textbf{WorldCraft:} Preserved changes to object positions when the camera moved away and returned.}
+\entry{Alibaba DAMO Academy}{Research Intern}
+  {Accelerated video inpainting using optical-flow-guided latent interpolation and an attention cache.}
+\entry{Institute of Software, Chinese Academy of Sciences}{Graduate Research}
+  {Developed UniST, a single model that learns style transfer jointly from images and videos.}
+
+\cvsection{Honors \& Languages}
+First-Class Academic Scholarship, Chinese Academy of Sciences; Excellent Graduate of Sichuan Province; Excellent Graduate of the University of Electronic Science and Technology of China.\par
+English: TOEFL 96; CET-6 520; CET-4 586.
+\end{document}

@@ -68,7 +68,9 @@ in `hero.json`. Remove that link to disable fetching; no source-code edit is nee
 ## Resume PDF preview
 
 Set `"preview": "pdf"` on a primary link in `hero.json` to open a custom PDF
-window. For example: `{ "label": "Resume", "asset": "assets/Anleeno-Xu-Resume-mini.pdf", "preview": "pdf" }`.
+window. The homepage uses `{ "label": "CV", "asset": "assets/Bohai-Gu-CV.pdf", "preview": "pdf" }`.
+After editing the public CV, rebuild its PDF from the repository root with
+`tectonic -X compile cv/Bohai-Gu-CV.tex --outdir src/assets`.
 The viewer supports page navigation, zoom, text selection, and download.
 Remove `preview` to use the regular link behavior.
 

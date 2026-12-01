@@ -13,12 +13,8 @@
         "text": ", Yueyang Yuan, Taiyi Wu, Dazhao Du, Jian Liu, Xiaoyi Pang, Jie Zhang, Xiaocheng Lu, Haobin Zhong, Xiaotong Zhao, Alan Zhao, Song Guo"
       }
     ],
-    "venue": "AAAI '26 (under review)",
+    "venue": "AAAI 2027",
     "venueType": "conference",
-    "authorTag": {
-      "label": "Reviewer scores 7 / 6 / 6 / 6 / 5 · mean 6.0",
-      "type": "rank"
-    },
     "tags": [
       "Video World Model",
       "Reinforcement Learning",
@@ -26,7 +22,7 @@
       "Long-Horizon Generation"
     ],
     "link": "https://arxiv.org/abs/2608.04964",
-    "citation": "B. Gu, Y. Yuan, T. Wu, D. Du, J. Liu, X. Pang, J. Zhang, X. Lu, H. Zhong, X. Zhao, A. Zhao, and S. Guo, \"WorldCycle: Self-Verifiable Reinforcement Learning for Long-Horizon Video World Models,\" arXiv preprint arXiv:2608.04964, 2026."
+    "citation": "B. Gu, Y. Yuan, T. Wu, D. Du, J. Liu, X. Pang, J. Zhang, X. Lu, H. Zhong, X. Zhao, A. Zhao, and S. Guo, \"WorldCycle: Self-Verifiable Reinforcement Learning for Long-Horizon Video World Models,\" accepted to the AAAI Conference on Artificial Intelligence (AAAI 2027)."
   },
   {
     "id": "worldcraft",
@@ -71,7 +67,7 @@
         "text": "*, Taiyi Wu, Dazhao Du, Jian Liu, Shuai Yang, Xiaotong Zhao, Alan Zhao, Yueyang Yuan*, Xiaoyi Pang, Jie Zhang, Song Guo"
       }
     ],
-    "venue": "AAAI '26 (under review)",
+    "venue": "AAAI 2027",
     "venueType": "conference",
     "tags": [
       "Video Editing",
@@ -80,7 +76,7 @@
       "Spatial DPO"
     ],
     "link": "https://arxiv.org/abs/2603.06140",
-    "citation": "B. Gu, T. Wu, D. Du, J. Liu, S. Yang, X. Zhao, A. Zhao, Y. Yuan, X. Pang, J. Zhang, and S. Guo, \"PhysInsert: Anticipatory Planning and Spatial Preference Optimization for Physics-Verifiable Video Object Insertion,\" arXiv preprint arXiv:2603.06140, 2026."
+    "citation": "B. Gu, T. Wu, D. Du, J. Liu, S. Yang, X. Zhao, A. Zhao, Y. Yuan, X. Pang, J. Zhang, and S. Guo, \"PhysInsert: Anticipatory Planning and Spatial Preference Optimization for Physics-Verifiable Video Object Insertion,\" accepted to the AAAI Conference on Artificial Intelligence (AAAI 2027)."
   },
   {
     "id": "floed",

@@ -1,13 +1,11 @@
 [
   {
-    "date": "2026.11",
+    "date": "2026.12",
     "segments": [
-      { "text": "Our paper " },
-      { "text": "WorldCycle", "strong": true },
-      { "text": " entered the final review stage at AAAI 2026, with reviewer scores " },
-      { "text": "7 / 6 / 6 / 6 / 5", "strong": true },
-      { "text": " (mean 6.0). " },
-      { "text": "Review details", "href": "https://nevsnev.github.io/Worldcycle/#peer-review" },
+      { "text": "Three papers were accepted to " },
+      { "text": "AAAI 2027", "strong": true },
+      { "text": ". One paper was accepted to " },
+      { "text": "ACM MM 2026", "strong": true },
       { "text": "." }
     ]
   },
