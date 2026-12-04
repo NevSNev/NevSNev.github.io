@@ -29,7 +29,11 @@
       },
       {
         "label": "Output:",
-        "text": "Collaborated on WorldCycle and WorldCraft; built the FloED optical-flow-guided diffusion inpainting pipeline (IEEE TCSVT 2026)."
+        "text": "Collaborated on WorldCycle and WorldCraft."
+      },
+      {
+        "label": "PhysInsert:",
+        "text": "Planned object motion and trained a video generator to favor physically plausible insertions (AAAI 2027)."
       }
     ]
   },
@@ -43,6 +47,10 @@
       {
         "label": "Scope:",
         "text": "Video generation and editing research at DAMO Academy, with emphasis on diffusion-based controllable video synthesis."
+      },
+      {
+        "label": "FloED:",
+        "text": "Built an optical-flow-guided diffusion pipeline for video inpainting (IEEE TCSVT 2026)."
       }
     ]
   },
