@@ -3,6 +3,15 @@
     "date": "2026.12",
     "highlighted": true,
     "segments": [
+      { "text": "One paper was accepted to " },
+      { "text": "ICLR 2027", "strong": true },
+      { "text": "." }
+    ]
+  },
+  {
+    "date": "2026.12",
+    "highlighted": true,
+    "segments": [
       { "text": "Three papers were accepted to " },
       { "text": "AAAI 2027", "strong": true },
       { "text": "." }
